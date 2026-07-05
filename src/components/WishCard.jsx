@@ -11,7 +11,7 @@ export default function WishCard() {
         <p>
           Aziz Oydinaxon! Sening kulgingdek yorqin, ko'zlaringdek shirin bir hayot tilaymiz senga. Har kuning bayramdek quvonchli, har qadaming baxtli bo'lsin. Sog'lom, quvnoq va hamisha sevib o'rgan bo'lib ulg'ay...!
         </p>
-        <div className="signoff">— Seni juda-juda sevgan tog'ang. 💛</div>
+        <div className="signoff">— Seni juda-juda yaxshi ko'rgan tog'ang. 💛</div>
       </div>
     </section>
   )
